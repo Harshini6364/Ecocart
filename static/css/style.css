@@ -1,0 +1,39 @@
+/* body {
+    background-color: #f4fff4;
+    font-family: Arial;
+}
+
+header {
+    background-color: #2e7d32;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+} */
+ body {
+    font-family: Arial;
+    background: #f4fdf4;
+}
+
+header {
+    background: #2e7d32;
+    color: white;
+    padding: 15px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+}
